@@ -1,0 +1,29 @@
+.no-hover-effect,
+.no-hover-effect:hover {
+    transform: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    border-color: transparent !important;
+    color: inherit !important;
+}
+
+.cart-badge {
+    font-size: 0.7em !important;
+    min-width: 18px !important;
+    height: 18px !important;
+}
+
+@media only screen and (max-width: 991px) {
+    .menu_side_area .btn-main {
+        display: inline-block !important;
+        margin-right: 10px !important;
+        padding: 5px 10px !important;
+    }
+    .menu_side_area {
+        display: flex !important;
+        align-items: center;
+    }
+    .menu_side_area .btn-main span a {
+        font-size: 13px;
+    }
+}
